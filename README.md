@@ -1,4 +1,6 @@
 # Cribado Binario Dual de 64 bits (Dual 64-bit Modular Block Sieve)
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.24946057)
+
 
 **Autor:** César Sainz García (2026)  
 **Obra de referencia:** *El Código Oculto de los Números: Cálculo por Bloques Visuales y Cribado de Alta Escala*
